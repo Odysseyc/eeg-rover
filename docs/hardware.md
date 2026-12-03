@@ -55,3 +55,7 @@ rostopic echo /rover/battery   # battery %
 rostopic echo /rover/speed     # measured speed, m/s
 rostopic pub -r 20 /cmd_vel geometry_msgs/Twist "{linear: {x: 0.3}}"   # drive slowly; Ctrl+C and it stops after 0.5 s
 ```
+
+## Camera view
+On the Jetson: `/usr/bin/python3 ~/eeg-rover/rover/scripts/camera_stream.py` (add `--csi` for a ribbon camera),
+then open `http://<jetson-ip>:8081` in a browser on the laptop. `--test` streams a test pattern without a camera.

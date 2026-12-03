@@ -20,5 +20,8 @@ setup(
         'sim_node = mujoco_car_sim.sim_node:main',
         'keyboard_teleop = mujoco_car_sim.keyboard_teleop:main',
         'rover_bridge = mujoco_car_sim.rover_bridge:main',
+        'intent_keyboard = mujoco_car_sim.intent_keyboard:main',
+        'eeg_replay = mujoco_car_sim.eeg_replay_node:main',
+        'bci_drive = mujoco_car_sim.bci_drive_node:main',
     ]},
 )
